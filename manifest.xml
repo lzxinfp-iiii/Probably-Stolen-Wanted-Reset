@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>wanted_reset</ID>
+  <Name>通缉人物状态重置 / Wanted Character Reset</Name>
+  <Author>lzxinfp-iiii</Author>
+  <ModVersion>1.1</ModVersion>
+  <Description>按人物单独重置 15 名通缉与剧情角色的全部状态（特殊日期、排期、事件队列、电话状态）回到初始；重置前自动备份存档为新槽位；已获得的赏金与声望不回退。F7 面板、到访追踪状态列、改造人威胁值显示、中英切换、可改热键、wanted-reset 命令、全部重置二次确认。Reset 15 wanted/story characters fully, per character, with automatic save backup; rewards and reputation are not reverted. F7 panel, visit tracking, live Aug threat, bilingual UI, rebindable hotkey, wanted-reset command, confirmed reset-all.</Description>
+  <GameVersions>
+    <Version>0.46D</Version>
+    <Version>1.0.0</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>WantedReset.dll</Assembly>
+  </Assemblies>
+  <Capabilities>
+    <Capability>files</Capability>
+  </Capabilities>
+</Manifest>
